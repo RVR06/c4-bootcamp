@@ -1,11 +1,19 @@
 services:
+  # Live-reload dev server: docker compose up  ->  http://localhost:1313
   hugo:
-    image: hugomods/hugo:exts-0.123.8
-    command: hugo server --bind 0.0.0.0
-    environment:
-      - HUGO_CACHEDIR=/opt/build/cache/hugo_cache/
+    build:
+      context: .
+      target: dev
     volumes:
       - ".:/src"
-      - \\wsl.localhost\Ubuntu\usr\hugo_cache:/opt/build/cache/hugo_cache/
     ports:
-      - "1313:1313"
+      - "1314:1313"
+
+  # Production-like static build behind nginx: docker compose --profile site up site  ->  http://localhost:8080
+  site:
+    profiles: ["site"]
+    build:
+      context: .
+      target: site
+    ports:
+      - "8080:8080"

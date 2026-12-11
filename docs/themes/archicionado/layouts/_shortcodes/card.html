@@ -1,0 +1,1 @@
+<div class="card">{{ with .Get "header" }}<div class="card-head">{{ . | markdownify }}</div>{{ end }}<div class="card-body">{{ .Inner | markdownify }}</div></div>
