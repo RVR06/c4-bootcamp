@@ -40,38 +40,38 @@ description: "Draw the architecture you already have"
 
 ## Exercises
 
-The exercises are the stages of the [bootcamp repository](https://github.com/rvr06/c4-bootcamp). Each stage adds one idea to the same MILA workspace. Start with the [prerequisites](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2000) (Docker, VS Code, Cornifer).
+The exercises are the stages of the [bootcamp repository](https://github.com/archicionado/c4-bootcamp). Each stage adds one idea to the same MILA workspace. Start with the [prerequisites](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2000) (Docker, VS Code, Cornifer).
 
 | Stage | You learn | In the day |
 |---|---|---|
-| [01](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2001) | A first workspace and model | morning |
-| [02](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2002) | System landscape and system context views | morning |
-| [03](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2003) | People and relationships | morning |
-| [04](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2004) | Comments and tags | morning |
-| [05](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2005) | Containers and technologies | afternoon |
-| [06](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2006) | Components and component views | afternoon |
-| [07](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2007) | Animations and dynamic views | afternoon |
-| [08](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2008) | Deployment environments and nodes | afternoon |
-| [09](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2009) | Deployment groups and infrastructure nodes | afternoon |
-| [10](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2010) | Branding and themes | afternoon |
-| [11](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2011) | Filtered views | take-home |
-| [12](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2012) | Constants and perspectives | take-home |
-| [13](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2013) | Identifiers and implied relationships | take-home |
-| [14](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2014) | Embedded documentation | take-home |
-| [15](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2015) | Groups | take-home |
-| [16](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2016) | Includes and references | take-home |
-| [17](https://github.com/rvr06/c4-bootcamp/tree/main/stage%2017) | Extending a model, and what's next | take-home |
+| [01](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2001) | A first workspace and model | morning |
+| [02](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2002) | System landscape and system context views | morning |
+| [03](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2003) | People and relationships | morning |
+| [04](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2004) | Comments and tags | morning |
+| [05](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2005) | Containers and technologies | afternoon |
+| [06](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2006) | Components and component views | afternoon |
+| [07](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2007) | Animations and dynamic views | afternoon |
+| [08](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2008) | Deployment environments and nodes | afternoon |
+| [09](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2009) | Deployment groups and infrastructure nodes | afternoon |
+| [10](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2010) | Branding and themes | afternoon |
+| [11](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2011) | Filtered views | take-home |
+| [12](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2012) | Constants and perspectives | take-home |
+| [13](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2013) | Identifiers and implied relationships | take-home |
+| [14](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2014) | Embedded documentation | take-home |
+| [15](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2015) | Groups | take-home |
+| [16](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2016) | Includes and references | take-home |
+| [17](https://github.com/archicionado/c4-bootcamp/tree/main/stage%2017) | Extending a model, and what's next | take-home |
 
 Bonus stages, for those who finish early:
 
-- [Bonus 01](https://github.com/rvr06/c4-bootcamp/tree/main/bonus%20stage%2001): a C4 hack, hexagonal architecture.
-- [Bonus 02](https://github.com/rvr06/c4-bootcamp/tree/main/bonus%20stage%2002): descriptions and URLs, a Dockerfile and an SBOM in the model.
-- [Bonus 03](https://github.com/rvr06/c4-bootcamp/tree/main/bonus%20stage%2003): deployment landscapes and hubs.
-- [Bonus 04](https://github.com/rvr06/c4-bootcamp/tree/main/bonus%20stage%2004): a C4 hack, denoised landscape and context.
+- [Bonus 01](https://github.com/archicionado/c4-bootcamp/tree/main/bonus%20stage%2001): a C4 hack, hexagonal architecture.
+- [Bonus 02](https://github.com/archicionado/c4-bootcamp/tree/main/bonus%20stage%2002): descriptions and URLs, a Dockerfile and an SBOM in the model.
+- [Bonus 03](https://github.com/archicionado/c4-bootcamp/tree/main/bonus%20stage%2003): deployment landscapes and hubs.
+- [Bonus 04](https://github.com/archicionado/c4-bootcamp/tree/main/bonus%20stage%2004): a C4 hack, denoised landscape and context.
 
 ## Materials
 
-- The [exercise repository](https://github.com/rvr06/c4-bootcamp) and this site, session by session, as pre-reading.
+- The [exercise repository](https://github.com/archicionado/c4-bootcamp) and this site, session by session, as pre-reading.
 - A laptop with Docker, VS Code and the [Cornifer](https://github.com/rvr06/cornifer) extension.
 
 Looking for the story behind the tools? The same author tells it in [Heraldry Tales](https://rvr06.github.io/heraldry/).
