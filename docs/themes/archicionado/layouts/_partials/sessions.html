@@ -1,0 +1,14 @@
+<ol class="chapter-list">
+{{ range (site.GetPage "/docs").Pages.ByWeight }}
+  <li>
+    <a href="{{ .RelPermalink }}">
+      <span class="num">{{ printf "%02d" .Weight }}</span>
+      <span class="body">
+        <strong>{{ .Title }}</strong>
+        <span class="sum">{{ .Params.description }}</span>
+        <span class="meta">{{ mul .ReadingTime 1 }} min read</span>
+      </span>
+    </a>
+  </li>
+{{ end }}
+</ol>

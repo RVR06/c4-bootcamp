@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="Master class timeline: a morning and an afternoon swimlane over one full day, with a lunch break between them. Talks in blue, demos in green, exercises in red, discussions in purple, breaks dashed.">
+<rect width="1200" height="640" fill="#0c1a1f"/>
+<text x="50" y="24" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="18" fill="#b99d62" letter-spacing="1">Morning · think in levels</text>
+<rect x="50.0" y="138" width="143.7" height="50" rx="4" fill="#0c7cba"/>
+<path d="M121.8 138V108" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="121.8" y="56" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">9:00</text>
+<text x="121.8" y="78" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Why architecture matters</text>
+<text x="121.8" y="98" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">talk · session 01</text>
+<rect x="196.7" y="138" width="143.7" height="50" rx="4" fill="#7ab648"/>
+<path d="M268.5 188V218" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="268.5" y="240" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">9:30</text>
+<text x="268.5" y="262" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >The C4 model</text>
+<text x="268.5" y="282" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">demo · session 02</text>
+<rect x="343.3" y="138" width="94.8" height="50" rx="4" fill="#834187"/>
+<path d="M390.7 138V108" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="390.7" y="56" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">10:00</text>
+<text x="390.7" y="78" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Conventions</text>
+<text x="390.7" y="98" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">discussion · session 03</text>
+<rect x="441.1" y="138" width="70.3" height="50" rx="4" fill="#2a3a3a" stroke="#b99d62" stroke-dasharray="5 4"/>
+<path d="M476.3 188V218" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="476.3" y="240" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">10:20</text>
+<text x="476.3" y="262" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Break</text>
+<rect x="514.4" y="138" width="412.6" height="50" rx="4" fill="#c92d39"/>
+<path d="M720.7 138V108" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="720.7" y="56" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">10:35</text>
+<text x="720.7" y="78" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >First workspace</text>
+<text x="720.7" y="98" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">exercise · stages 01 to 04</text>
+<rect x="930.0" y="138" width="143.7" height="50" rx="4" fill="#7ab648"/>
+<path d="M1001.8 188V218" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="1001.8" y="240" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">12:00</text>
+<text x="1001.8" y="262" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >MILA case study</text>
+<text x="1001.8" y="282" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">demo · session 04</text>
+<path d="M50 296H1150" stroke="#b99d62" stroke-opacity=".35" stroke-dasharray="3 6"/>
+<text x="600.0" y="312" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">12:30 – 13:30 · lunch</text>
+<text x="50" y="332" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="18" fill="#b99d62" letter-spacing="1">Afternoon · craft the model</text>
+<rect x="50.0" y="446" width="363.7" height="50" rx="4" fill="#c92d39"/>
+<path d="M231.8 446V416" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="231.8" y="364" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">13:30</text>
+<text x="231.8" y="386" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Containers and components</text>
+<text x="231.8" y="406" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">exercise · stages 05 to 07</text>
+<rect x="416.7" y="446" width="70.3" height="50" rx="4" fill="#2a3a3a" stroke="#b99d62" stroke-dasharray="5 4"/>
+<path d="M451.8 496V526" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="451.8" y="548" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">14:45</text>
+<text x="451.8" y="570" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Break</text>
+<rect x="490.0" y="446" width="290.3" height="50" rx="4" fill="#c92d39"/>
+<path d="M635.2 446V416" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="635.2" y="364" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">15:00</text>
+<text x="635.2" y="386" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Deploy and brand</text>
+<text x="635.2" y="406" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">exercise · stages 08 to 10</text>
+<rect x="783.3" y="446" width="119.2" height="50" rx="4" fill="#0c7cba"/>
+<path d="M842.9 496V526" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="842.9" y="548" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">16:00</text>
+<text x="842.9" y="570" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Sketch or code?</text>
+<text x="842.9" y="590" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">talk · sessions 05 to 08</text>
+<rect x="905.6" y="446" width="119.2" height="50" rx="4" fill="#0c7cba"/>
+<path d="M965.2 446V416" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="965.2" y="364" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">16:25</text>
+<text x="965.2" y="386" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >ADRs, lifecycle</text>
+<text x="965.2" y="406" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">talk · sessions 07, 09</text>
+<rect x="1027.8" y="446" width="119.2" height="50" rx="4" fill="#834187"/>
+<path d="M1087.4 496V526" stroke="#b99d62" stroke-width="1" opacity=".6"/>
+<text x="1087.4" y="548" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="15" fill="#b99d62" text-anchor="middle" letter-spacing="2">16:50</text>
+<text x="1087.4" y="570" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="20" fill="#fffff0" text-anchor="middle" >Debrief</text>
+<text x="1087.4" y="590" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b" text-anchor="middle" font-style="italic">discussion</text>
+<rect x="330" y="616" width="16" height="10" rx="2" fill="#0c7cba"/>
+<text x="352" y="625" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b">talk</text>
+<rect x="450" y="616" width="16" height="10" rx="2" fill="#7ab648"/>
+<text x="472" y="625" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b">demo</text>
+<rect x="570" y="616" width="16" height="10" rx="2" fill="#c92d39"/>
+<text x="592" y="625" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b">exercise</text>
+<rect x="690" y="616" width="16" height="10" rx="2" fill="#834187"/>
+<text x="712" y="625" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b">discussion</text>
+<rect x="810" y="616" width="16" height="10" rx="2" fill="#2a3a3a" stroke="#b99d62" stroke-dasharray="3 2"/>
+<text x="832" y="625" font-family="Palatino Linotype, Palatino, Book Antiqua, Georgia, serif" font-size="14" fill="#b8b39b">break</text>
+</svg>

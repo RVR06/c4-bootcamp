@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $pages := (site.GetPage "/docs").Pages.ByWeight }}
+<article class="post">
+  <header class="post-head">
+    <p class="kicker">Session {{ printf "%02d" .Weight }} · {{ .ReadingTime }} min read</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+  <div class="content">{{ .Content }}</div>
+  <nav class="pager">
+    {{ range $i, $p := $pages }}
+      {{ if eq $p.RelPermalink $.RelPermalink }}
+        {{ if gt $i 0 }}{{ with index $pages (sub $i 1) }}<a class="prev" href="{{ .RelPermalink }}"><small>← Previous</small>{{ .Title }}</a>{{ end }}{{ else }}<span></span>{{ end }}
+        {{ if lt (add $i 1) (len $pages) }}{{ with index $pages (add $i 1) }}<a class="next" href="{{ .RelPermalink }}"><small>Next →</small>{{ .Title }}</a>{{ end }}{{ end }}
+      {{ end }}
+    {{ end }}
+  </nav>
+</article>
+{{ end }}

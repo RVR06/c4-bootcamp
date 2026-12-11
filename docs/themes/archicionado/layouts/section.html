@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="page-head">
+  <p class="kicker">{{ if eq .Section "docs" }}C4 Bootcamp{{ else }}{{ with .Params.description }}{{ . }}{{ else }}C4 Bootcamp{{ end }}{{ end }}</p>
+  <h1>{{ .Title }}</h1>
+</section>
+{{ if or (eq .Section "talk") (eq .Section "masterclass") }}<div class="lede talk-page">{{ .Content }}</div>{{ else }}<div class="content{{ if eq .Section "about" }} about-page{{ end }}">{{ .Content }}</div>{{ end }}
+{{ if eq .Section "docs" }}
+<section class="chapters">
+  <h2>Sessions</h2>
+  {{ partial "sessions.html" . }}
+</section>
+{{ end }}
+{{ end }}

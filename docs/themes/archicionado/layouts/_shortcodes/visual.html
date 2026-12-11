@@ -1,0 +1,7 @@
+{{- $src := .Get "src" -}}
+{{- $res := $.Page.Resources.GetMatch $src -}}
+{{- if not $res }}{{ errorf "visual: %q not found in %s" $src $.Page.File.Path }}{{ end -}}
+<figure class="visual">
+  <img src="{{ $res.RelPermalink }}" alt="{{ .Get "caption" }}" loading="lazy">
+  <figcaption>{{ .Get "caption" }}</figcaption>
+</figure>

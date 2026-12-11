@@ -1,0 +1,22 @@
+{{ define "main" }}
+<section class="hero">
+  <img class="hero-mark" src="{{ "brand/mark.svg" | relURL }}" alt="C4 Bootcamp">
+  <p class="hero-name">C4 <span>Bootcamp</span></p>
+  <p class="kicker">Bootcamp from the cartographer's trade</p>
+  <h1>{{ site.Params.tagline }}</h1>
+  <div class="lede">{{ .Content }}</div>
+  <p class="cta"><a class="btn" href="{{ "docs/" | relURL }}">Start with session 1</a>
+  <a class="btn ghost" href="{{ "masterclass/" | relURL }}">Do the exercises</a></p>
+</section>
+
+<section class="paths">
+  {{ range .Params.pillars }}
+  <div class="{{ .class }}"><a class="trail-link" href="{{ .link | relURL }}"><h3>{{ .title }}</h3><p>{{ .text | markdownify }}</p><p class="steps">{{ .steps }} →</p></a></div>
+  {{ end }}
+</section>
+
+<section class="chapters">
+  <h2>The journey</h2>
+  {{ partial "sessions.html" . }}
+</section>
+{{ end }}
