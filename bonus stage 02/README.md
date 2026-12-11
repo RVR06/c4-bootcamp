@@ -129,13 +129,13 @@ Enabling `diagram tooltip` in the `Structurizr` toolbar (in red) will activate p
 
 Application containerization is based on self-contained blueprint files, such as `Dockerfile` for `docker` or `definition file` (`.def`) for `singularity`, that can be easily referenced from `software model` leveraging `url` field. Then, you can decide to:
 * provide base image `url`, e.g. `https://hub.docker.com/_/mongo` to speed up access or point to a dedicated version
-* provide blueprint `url`, e.g. `https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile` to link to matching blueprint
+* provide blueprint `url`, e.g. `https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile` to link to matching blueprint
 
 ```diff
 w01_ = deploymentNode "Worker 01" "" "Azure" "Microsoft Azure - All Resources" 1 {
 	k8s_ = deploymentNode "Orchestration" "" "Kubernetes" "Microsoft Azure - Kubernetes Services" 1 {
 		docker_ = deploymentNode "mcr.microsoft.com/dotnet/aspnet:6.0" "Enforce Debian OS to lighten footprint." "Docker" "Microsoft Azure - Container Instances" 1 {
-+			url https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
++			url https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
 			api_ = containerInstance mila.api worker1_ "" {
 			}
 		}
@@ -179,9 +179,9 @@ that you can in-turn reference through `url` field to enrich the `software model
 w01_ = deploymentNode "Worker 01" "" "Azure" "Microsoft Azure - All Resources" 1 {
 	k8s_ = deploymentNode "Orchestration" "" "Kubernetes" "Microsoft Azure - Kubernetes Services" 1 {
 		docker_ = deploymentNode "mcr.microsoft.com/dotnet/aspnet:6.0" "Enforce Debian OS to lighten footprint." "Docker" "Microsoft Azure - Container Instances" 1 {
-			url https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
+			url https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
 			api_ = containerInstance mila.api worker1_ "" {
-+				url https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/sbom/sbom.txt
++				url https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/sbom/sbom.txt
 			}
 		}
 		

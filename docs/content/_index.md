@@ -21,4 +21,4 @@ A good architecture design is fundamental to build a stable, scalable and sustai
 
 The **C4 model** is an *abstraction-first* approach to sketching architecture. **Architecture as code** keeps that documentation maintainable: one textual model, many views. Together they make a robust strategy to document and maintain any architecture.
 
-Along the journey we stress the benefits of moving towards architecture as code, then it is time to [get our hands dirty](https://github.com/rvr06/c4-bootcamp).
+Along the journey we stress the benefits of moving towards architecture as code, then it is time to [get our hands dirty](https://github.com/archicionado/c4-bootcamp).

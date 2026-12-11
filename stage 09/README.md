@@ -507,7 +507,7 @@ Obviously, `health check` view performs this dynamically leveraging provided `he
 
 📘 Completing this stage should lead to this [final workspace](./workspace.dsl).  
 
-Whether you leverage autolayout or you tailor a custom one, ensure you keep [consistency](https://rvr06.github.io/c4-bootcamp/docs/usage/#layout-consistency) between related `view`. Here, you may notice how layout support difference spotting between `dev` & `prod` deployments, as everything is consistently dispatched.  
+Whether you leverage autolayout or you tailor a custom one, ensure you keep [consistency](https://archicionado.github.io/c4-bootcamp/docs/usage/#layout-consistency) between related `view`. Here, you may notice how layout support difference spotting between `dev` & `prod` deployments, as everything is consistently dispatched.  
 
 [Next chapter](../stage%2010/README.md) will go a step further to beautify deployment views. 
 

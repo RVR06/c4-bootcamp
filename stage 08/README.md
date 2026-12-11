@@ -251,7 +251,7 @@ In some cases, it is useful to materialize cardinality eg to highlight we addres
 
 📘 Completing this stage should lead to this [final workspace](./workspace.dsl).  
 
-The fact that [deployment view](https://rvr06.github.io/c4-bootcamp/docs/c4-model/#complementary-diagram) was introduced after the [4 main ones](https://rvr06.github.io/c4-bootcamp/docs/c4-model/#recipe) does not mean it should be less considered. Describing how `software model` is deployed will support discussion at an early stage, such as how do we organize our team to develop and test, or what is our `CI/CD` infrastructure needs, ...
+The fact that [deployment view](https://archicionado.github.io/c4-bootcamp/docs/c4-model/#complementary-diagram) was introduced after the [4 main ones](https://archicionado.github.io/c4-bootcamp/docs/c4-model/#recipe) does not mean it should be less considered. Describing how `software model` is deployed will support discussion at an early stage, such as how do we organize our team to develop and test, or what is our `CI/CD` infrastructure needs, ...
 
 Let's move to the [next stage](../stage%2009/README.md) to scale this approach.
 

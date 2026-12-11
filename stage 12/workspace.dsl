@@ -12,7 +12,7 @@ workspace "MILA" "Multiple Images Lightweight Acquisition" {
 		simon = person "Simulation engineer" "Crafts physics-based simulation." ""
 		
 		mila = softwareSystem "MILA" "Provides lightweight material acquisition facilities & crafts self-contained material assets." "" {
-			url https://github.com/rvr06/c4-bootcamp/blob/main/stage%2000/specs.md
+			url https://github.com/archicionado/c4-bootcamp/blob/main/stage%2000/specs.md
 			
 			spa = container "Web application" "Provides limited facilities to upload constrained pictures set." "Blazor" "#web" {
 				perspectives {

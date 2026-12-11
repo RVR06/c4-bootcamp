@@ -8,7 +8,7 @@ workspace "MILA" "Multiple Images Lightweight Acquisition" {
 		simon = person "Simulation engineer" "Crafts physics-based simulation." ""
 		
 		mila = softwareSystem "MILA" "Provides lightweight material acquisition facilities & crafts self-contained material assets." "" {
-			url https://github.com/rvr06/c4-bootcamp/blob/main/stage%2000/specs.md
+			url https://github.com/archicionado/c4-bootcamp/blob/main/stage%2000/specs.md
 			
 			spa = container "Web application" "Provides limited facilities to upload constrained pictures set." "Blazor" "#web" {
 			}
@@ -103,9 +103,9 @@ workspace "MILA" "Multiple Images Lightweight Acquisition" {
 				w01_ = deploymentNode "Worker 01" "" "Azure" "Microsoft Azure - All Resources" 1 {
 					k8s_ = deploymentNode "Orchestration" "" "Kubernetes" "Microsoft Azure - Kubernetes Services" 1 {
 						docker_ = deploymentNode "mcr.microsoft.com/dotnet/aspnet:6.0" "Enforce Debian OS to lighten footprint. Benefit from legacy test campaign. Other distribution may work but won't be heavily tested against." "Docker" "Microsoft Azure - Container Instances" 1 {
-							url https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
+							url https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/Dockerfile
 							api_ = containerInstance mila.api worker1_ "" {
-								url https://github.com/rvr06/c4-bootcamp/blob/main/bonus%20stage%2002/sbom/sbom.txt
+								url https://github.com/archicionado/c4-bootcamp/blob/main/bonus%20stage%2002/sbom/sbom.txt
 							}
 						}
 						

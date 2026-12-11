@@ -1,6 +1,6 @@
 # BOOTCAMP
 
-We introduced the concept of [architecture as code, or a code-first approach](https://rvr06.github.io/c4-bootcamp/docs/code). We took the opportunity to leverage the [Structurizr tool suite](https://rvr06.github.io/c4-bootcamp/docs/code/#structurizr) to support the end-user journey. However, most of that journey focused on what you can gain from a model defined as code, without spending too much time on how to author that model. It is now time to address this point.
+We introduced the concept of [architecture as code, or a code-first approach](https://archicionado.github.io/c4-bootcamp/docs/code). We took the opportunity to leverage the [Structurizr tool suite](https://archicionado.github.io/c4-bootcamp/docs/code/#structurizr) to support the end-user journey. However, most of that journey focused on what you can gain from a model defined as code, without spending too much time on how to author that model. It is now time to address this point.
 
 ## What will you learn from this course
 
@@ -19,8 +19,8 @@ This GitHub repository contains `workspaces` and other assets you will need to c
 Thus, if you want to follow the bootcamp we recommend doing the following:
 
 - Sign up for [GitHub](https://github.com), if you haven’t already.
-- [Clone this repository](https://github.com/rvr06/c4-bootcamp.git) to your local machine.
-- As you go through the project, keep a web browser tab open to the [c4 bootcamp](https://github.com/rvr06/c4-bootcamp/blob/main/README.md) so you can read all of the instructions clearly and easily.
+- [Clone this repository](https://github.com/archicionado/c4-bootcamp.git) to your local machine.
+- As you go through the project, keep a web browser tab open to the [c4 bootcamp](https://github.com/archicionado/c4-bootcamp/blob/main/README.md) so you can read all of the instructions clearly and easily.
 
 ### Bootcamp structure
 

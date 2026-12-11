@@ -79,7 +79,7 @@ views {
 
 ## Analysis
 
-You may have noticed how layout is shared among views, which may seem strange, but prove to be very powerful for [effective diff spoting](https://rvr06.github.io/c4-bootcamp/docs/usage/#layout-consistency).
+You may have noticed how layout is shared among views, which may seem strange, but prove to be very powerful for [effective diff spoting](https://archicionado.github.io/c4-bootcamp/docs/usage/#layout-consistency).
 
 ## Wrapup
 
