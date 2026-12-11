@@ -59,7 +59,7 @@ You end up with:
 - The `model` section which will handle the model description ie the elements & relationships
 - The `views` section which will expose which view we would like to surface from the model description
 
-[Naming](https://rvr06.github.io/c4-bootcamp/docs/convention/#taxonomy) your workspace as well as providing quick [description](https://rvr06.github.io/c4-bootcamp/docs/convention/#description) should be done at the very beginning. Don't wait for it, or you'll forget about it. 
+[Naming](https://archicionado.github.io/c4-bootcamp/docs/convention/#taxonomy) your workspace as well as providing quick [description](https://archicionado.github.io/c4-bootcamp/docs/convention/#description) should be done at the very beginning. Don't wait for it, or you'll forget about it. 
 
 ✏️ Fill in the different placeholders.
 

@@ -74,4 +74,4 @@ Bonus stages, for those who finish early:
 - The [exercise repository](https://github.com/archicionado/c4-bootcamp) and this site, session by session, as pre-reading.
 - A laptop with Docker, VS Code and the [Cornifer](https://github.com/rvr06/cornifer) extension.
 
-Looking for the story behind the tools? The same author tells it in [Heraldry Tales](https://rvr06.github.io/heraldry/).
+Looking for the story behind the tools? The same author tells it in [Heraldry Tales](https://archicionado.github.io/heraldry/).

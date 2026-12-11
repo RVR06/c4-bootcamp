@@ -8,7 +8,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   tagline = "A software mental model journey."
   repo = "https://github.com/archicionado/c4-bootcamp"
-  sibling = "https://rvr06.github.io/heraldry/"
+  sibling = "https://archicionado.github.io/heraldry/"
   author = "Romain Vasseur"
   copyright = "Licensed under CC BY-SA 4.0."
 

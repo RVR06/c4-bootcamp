@@ -126,7 +126,7 @@ model {
 	simon = person "Simulation engineer" "Crafts [...]" ""
 	
 	mila = softwareSystem "MILA" "Provides [...]" "" {
-		url https://github.com/rvr06/c4-bootcamp/blob/main/stage%2000/specs.md
+		url https://github.com/archicionado/c4-bootcamp/blob/main/stage%2000/specs.md
 	}
 	icarus = softwareSystem "Icarus" "Provides [...]" "#external" {
 	}
@@ -139,8 +139,8 @@ Doing so will enrich matching element within views with an extra `#` symbol. Dou
 Regarding the url precedence algorithm, last one wins:
 ```c4u
 cornifer = softwareSystem "Cornifer" "" "" {
-	url https://github.com/rvr06/c4-bootcamp/blob/main/stage%2000/specs.md
-	url https://github.com/rvr06/c4-bootcamp/
+	url https://github.com/archicionado/c4-bootcamp/blob/main/stage%2000/specs.md
+	url https://github.com/archicionado/c4-bootcamp/
 }
 ```
 Whatever you choose, enriching your model is important because it allows `.dsl` readers to quickly access meaningful information, turning your `software model` into an information hub.
